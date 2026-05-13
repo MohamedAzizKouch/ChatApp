@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+Config/index.js
+*.env
+.env.local
+.env*.local
+dist/
+web-build/
